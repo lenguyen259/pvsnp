@@ -91,3 +91,5 @@ Steps proved ahead of time but never assigned are not listed here: L-meta-413, 4
 - 2026-11-28 L-meta-18170 (prove, solid, 62 pts): MAJ7 has an AND/OR/NOT fan-in-2 circuit of <=19 gates (existence). Full-adder construction costs about 3x12=36 gates; a 19-gate circuit needs exact/local SAT synthesis at 7 inputs, 19 gates (far beyond my ~10-gate limit). Released other; 'Majority of' titles auto-skipped.
 
 ## L-meta-9750 (782 pts, open): no <=20-gate AND/OR/NOT circuit for 12-vertex 16-edge graph with NOT allowed; exact SAT at 12 inputs/20 gates out of reach; released other (2026-11-28).
+
+## L-lib-1481 (36 pts): got at 17:24 UTC, released other at user's request to pause polling (2026-11-29).
